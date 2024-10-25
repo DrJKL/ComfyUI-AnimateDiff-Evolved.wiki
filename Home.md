@@ -1,1 +1,1 @@
-![Basic Workflow](/examples/workflows/ade_basic.png)
+![Basic Workflow](https://github.com/DrJKL/ComfyUI-AnimateDiff-Evolved/blob/drjkl/examples-1/examples/workflows/ade_basic.png?raw=true)
